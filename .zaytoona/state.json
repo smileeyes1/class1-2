@@ -9177,18 +9177,18 @@
       "jobId": "release-evidence"
     }
   ],
-  "updatedAt": "2026-12-09T12:55:43.387Z",
+  "updatedAt": "2026-12-10T04:00:01.204Z",
   "control": {
     "lastDecision": {
       "kind": "IDLE"
     },
-    "decidedAt": "2026-12-09T12:55:43.387Z",
+    "decidedAt": "2026-12-10T04:00:01.204Z",
     "nextWake": {
       "version": 1,
       "reason": "IDLE",
       "delayMs": 3600000,
-      "nextWakeAt": "2026-12-09T13:55:43.387Z",
-      "computedAt": "2026-12-09T12:55:43.387Z"
+      "nextWakeAt": "2026-12-10T05:00:01.204Z",
+      "computedAt": "2026-12-10T04:00:01.204Z"
     }
   }
 }
